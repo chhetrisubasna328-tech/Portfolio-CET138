@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap Framework</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">My Portfolio</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link active" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <h2>Bootstrap Framework</h2>
+    <p>
+      Bootstrap is a free and open-source web framework built on CSS, JavaScript, and HTML to create responsive, mobile-first websites quickly and easily...
+    </p>
+
+    <h3>How Bootstrap works</h3>
+    <p>
+      Bootstrap provides a grid system, CSS classes, and JavaScript components to help build responsive and interactive webpages efficiently.
+    </p>
+
+    <pre><code>&lt;div class="row"&gt;
+  &lt;div class="col-md-6 bg-light p-3"&gt;Column 1&lt;/div&gt;
+  &lt;div class="col-md-6 bg-dark text-white p-3"&gt;Column 2&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;button class="btn btn-primary"&gt;Bootstrap Button&lt;/button&gt;</code></pre>
+
+    <!-- Example Sections -->
+    <hr>
+    <h3>Bootstrap Cards</h3>
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <div class="card">
+          <img src="https://via.placeholder.com/150" class="card-img-top" alt="Card Image">
+          <div class="card-body">
+            <h5 class="card-title">Card Title 1</h5>
+            <p class="card-text">Some quick example text to build on the card title.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card">
+          <img src="https://via.placeholder.com/150" class="card-img-top" alt="Card Image">
+          <div class="card-body">
+            <h5 class="card-title">Card Title 2</h5>
+            <p class="card-text">Some more example text to build on the card title.</p>
+            <a href="#" class="btn btn-success">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card">
+          <img src="https://via.placeholder.com/150" class="card-img-top" alt="Card Image">
+          <div class="card-body">
+            <h5 class="card-title">Card Title 3</h5>
+            <p class="card-text">Even more text for the third card.</p>
+            <a href="#" class="btn btn-danger">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <hr>
+    <h3>Bootstrap Alerts</h3>
+    <div class="alert alert-primary" role="alert">This is a primary alert!</div>
+    <div class="alert alert-success" role="alert">This is a success alert!</div>
+    <div class="alert alert-warning" role="alert">This is a warning alert!</div>
+    <div class="alert alert-danger" role="alert">This is a danger alert!</div>
+
+    <hr>
+    <h3>Bootstrap Form Example</h3>
+    <form>
+      <div class="mb-3">
+        <label for="exampleInputEmail1" class="form-label">Email address</label>
+        <input type="email" class="form-control" id="exampleInputEmail1" placeholder="Enter email">
+      </div>
+      <div class="mb-3">
+        <label for="exampleInputPassword1" class="form-label">Password</label>
+        <input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password">
+      </div>
+      <div class="mb-3 form-check">
+        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+        <label class="form-check-label" for="exampleCheck1">Check me out</label>
+      </div>
+      <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+
+    <hr>
+    <h3>Bootstrap Table Example</h3>
+    <table class="table table-striped table-bordered">
+      <thead class="table-dark">
+        <tr>
+          <th>#</th>
+          <th>Name</th>
+          <th>Role</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Subasna Chhetri</td>
+          <td>Developer</td>
+          <td>Active</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Ankit Pokhrel </td>
+          <td>Designer</td>
+          <td>Active</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Sashank Shahi</td>
+          <td>Manager</td>
+          <td>Inactive</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- New Bootstrap Sections Start Here -->
+
+    <hr>
+    <h3>Bootstrap Accordion</h3>
+    <p>Want to organize content in a neat and collapsible way? Bootstrap's Accordion component is your best friend. Here's how it works:</p>
+    <div class="accordion" id="accordionExample">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+            What is Bootstrap?
+          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne">
+          <div class="accordion-body">
+            Bootstrap is a frontend toolkit to help you design websites faster using prebuilt components and utilities.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+            Is it mobile-friendly?
+          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo">
+          <div class="accordion-body">
+            Absolutely. Bootstrap is designed with a mobile-first approach, so your site looks great on all screen sizes.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <hr>
+    <h3>Bootstrap Progress Bar</h3>
+    <p>Track your progress like a pro! Here's how to create visually appealing progress indicators using Bootstrap:</p>
+    <div class="progress mb-3">
+      <div class="progress-bar bg-success" role="progressbar" style="width: 70%;">70%</div>
+    </div>
+    <div class="progress mb-3">
+      <div class="progress-bar bg-info progress-bar-striped progress-bar-animated" role="progressbar" style="width: 45%;">Loading...</div>
+    </div>
+
+    <hr>
+    <h3>Bootstrap Badges</h3>
+    <p>Need to highlight something like a notification count or status? Badges are perfect for that.</p>
+    <h5>Messages <span class="badge bg-primary">4</span></h5>
+    <h5>Tasks <span class="badge bg-warning text-dark">Pending</span></h5>
+    <h5>Status <span class="badge bg-success

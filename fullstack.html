@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CET138 – What is Full Stack?</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">CET138 ePortfolio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav1">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav1">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link active" href="fullstack.html">What is Full Stack?</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="container my-5">
+  <h1 class="mb-4">What is Full Stack Development?</h1>
+  <p>Full stack combines <strong>front-end</strong> (browser UI) and <strong>back-end</strong> (server, DB, APIs) to deliver complete web apps.</p>
+
+  <div class="row g-4">
+    <div class="col-md-6">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h2 class="h5">Front-end (Client-side)</h2>
+          <ul>
+            <li>HTML: semantic structure</li>
+            <li>CSS: layout, responsiveness, theme</li>
+            <li>JavaScript: interactivity, async fetch</li>
+          </ul>
+          <p class="small">Goal: accessible, responsive, performant UI.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h2 class="h5">Back-end (Server-side)</h2>
+          <ul>
+            <li>Business logic, APIs</li>
+            <li>Database operations, auth</li>
+            <li>Deployment & monitoring</li>
+          </ul>
+          <p class="small">Goal: secure, reliable, maintainable services.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="my-5">
+  <h2 class="h4">Demonstration: Simulated API Call</h2>
+  <p>This simulates a front-end calling a backend and rendering JSON (no real server needed).</p>
+  <div class="card shadow-sm">
+    <div class="card-body">
+      <button class="btn btn-primary mb-3" id="mockFetchBtn">Simulate API Call</button>
+      <pre id="mockApiOutput" class="bg-light p-3 rounded small" aria-live="polite">Click the button to fetch...</pre>
+    </div>
+  </div>
+</main>
+
+<footer class="border-top mt-5 py-4">
+  <div class="container small">© 2025 Subasna Chettri</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/script.js"></script>
+</body>
+</html>
